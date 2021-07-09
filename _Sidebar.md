@@ -3,9 +3,9 @@
 ## Installation & Use
 
 1. [Basic Installation and Cloning from GitHub]()
-2. [Using Excel2SBOL in a project]()
+2. [Using SBOL2Excel in a project]()
 
 ## For Developers
-3. [Contributing to Excel2SBOL]()
-4. [Excel2SBOL Module and Repository Architecture]()
-5. [Publishing Excel2SBOL]()
+3. [Contributing to SBOL2Excel]()
+4. [SBOL2Excel Module and Repository Architecture]()
+5. [Publishing SBOL2Excel]()
