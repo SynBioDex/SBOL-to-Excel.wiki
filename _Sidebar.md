@@ -3,7 +3,7 @@
 ## Installation & Use
 
 1. [Basic Installation and Cloning from GitHub](https://github.com/SynBioDex/SBOL-to-Excel#installation)
-2. [Using SBOL2Excel in a project]()
+2. [Using SBOL2Excel in a project](https://github.com/SynBioDex/SBOL-to-Excel/wiki/2.-Using-SBOL2Excel-in-a-Project)
 
 ## For Developers
 3. [Contributing to SBOL2Excel]()
