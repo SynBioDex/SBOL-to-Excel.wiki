@@ -8,5 +8,5 @@ SBOL-to-Excel is an open source python library providing conversion from [SBOL](
 
 # For Developers
 3. [Contributing to Excel2SBOL]()
-4. [SBOL2Excel Module and Repository Architecture]()
+4. [SBOL2Excel Module and Repository Architecture](https://github.com/SynBioDex/SBOL-to-Excel/wiki/4.-SBOL2Excel-Module-and-Repository-Architecture)
 5. [Publishing SBOL2Excel]()
