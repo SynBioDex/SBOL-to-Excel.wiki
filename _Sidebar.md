@@ -6,6 +6,6 @@
 2. [Using SBOL2Excel in a project](https://github.com/SynBioDex/SBOL-to-Excel/wiki/2.-Using-SBOL2Excel-in-a-Project)
 
 ## For Developers
-3. [Contributing to SBOL2Excel]()
+3. [Contributing to SBOL2Excel](https://github.com/SynBioDex/SBOL-to-Excel/wiki/3.-Contributing-to-SBOL2Excel)
 4. [SBOL2Excel Module and Repository Architecture]()
 5. [Publishing SBOL2Excel]()
